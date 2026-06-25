@@ -1,0 +1,4 @@
+{
+    "dbt.dbtPythonPathOverride": "D:\\DBT\\.venv\\Scripts\\python.exe",
+    "dbt.perspectiveTheme": "Pro Dark"
+}
