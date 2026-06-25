@@ -1,6 +1,6 @@
 sources:
   - name: databricks_dbt_catalog
-    database: dbt  
+    database: {{ target.database }}  
     schema: source
     tables:
       - name: dim_customer
