@@ -1,4 +1,9 @@
 {
     "dbt.dbtPythonPathOverride": "D:\\DBT\\.venv\\Scripts\\python.exe",
-    "dbt.perspectiveTheme": "Pro Dark"
+    "dbt.perspectiveTheme": "Pro Dark",
+    "terminal.integrated.env.windows": {
+    "DATABRICKS_TOKEN": "dapi69f6c7f97df1494f74c5980ef69b540a",
+    "DATABRICKS_HOST": "dbc-995ab47c-b166.cloud.databricks.com",
+    "DATABRICKS_HTTP_PATH": "/sql/1.0/warehouses/983d28758d588667"
+  }
 }

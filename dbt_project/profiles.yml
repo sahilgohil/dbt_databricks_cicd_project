@@ -2,16 +2,16 @@ dbt_project:
   outputs:
     dev:
       catalog: dbt
-      host: dbc-995ab47c-b166.cloud.databricks.com
-      http_path: /sql/1.0/warehouses/983d28758d588667
+      host: '{{ env_var("DATABRICKS_HOST") }}'
+      http_path: '{{ env_var("DATABRICKS_HTTP_PATH") }}'
       schema: default
       threads: 1
       token: '{{ env_var("DATABRICKS_TOKEN") }}'
       type: databricks
     prod:
       catalog: dbt_prod
-      host: dbc-995ab47c-b166.cloud.databricks.com
-      http_path: /sql/1.0/warehouses/983d28758d588667
+      host: '{{env_var("DATABRICKS_HOST")}}'
+      http_path: '{{env_var("DATABRICKS_HTTP_PATH")}}'
       schema: default
       threads: 1
       token: '{{ env_var("DATABRICKS_TOKEN") }}'
